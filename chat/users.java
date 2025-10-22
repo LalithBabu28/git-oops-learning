@@ -11,4 +11,9 @@ public class users {
         this.name = name;
         this.password = password;
     }
+
+    void send(int userid)
+    {
+
+    }
 }
